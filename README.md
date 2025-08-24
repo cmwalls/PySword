@@ -16,7 +16,6 @@ GUI to add, search, edit, and remove entries.
 - **Copy-to-clipboard** for quick paste (with auto-clear optional)
 - Minimal, responsive **Tkinter** UI
 
-*(If your build includes more—like categories, password generator, or auto-lock—list them here.)*
 
 ---
 
