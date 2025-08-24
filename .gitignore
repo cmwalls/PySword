@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.dist/
+.build/
+
+# Virtual envs
+.venv/
+env/
+venv/
+
+# macOS
+.DS_Store
+
+# App data (if you write a DB next to the script)
+*.db
+*.sqlite
+*.sqlite3
